@@ -791,8 +791,8 @@
     <icon src="https://poster.starhubgo.com/Linear_channels2/102_1920x1080_HTV.png?w=341%26h=192" />
   </programme>
   <programme channel="102" start="20261201140000 +0000" stop="20261201141500 +0000">
-    <title>My Person</title>
-    <desc>A mother and daughter navigating their love towards each other even through difficult circumstances.</desc>
+    <title>Growing Pains</title>
+    <desc>A young woman’s journey into adulthood is shaped by the guidance of her mentors, revealing what it takes to nurture hope and courage.</desc>
     <icon src="https://poster.starhubgo.com/Linear_channels2/102_1920x1080_HTV.png?w=341%26h=192" />
   </programme>
   <programme channel="102" start="20261201141500 +0000" stop="20261201151000 +0000">
@@ -2010,6 +2010,7 @@
   <programme channel="105" start="20261202133000 +0000" stop="20261202140000 +0000">
     <title>Ethiroli</title>
     <episode-num system="xmltv_ns">22.35.0</episode-num>
+    <desc>How have beauty pageants changed over the years? Ethiroli explores evolving expectations around appearance, confidence, intelligence, social responsibility and judging standards, while also examining how pageants for both women and men are being redefined today.</desc>
     <icon src="https://poster.starhubgo.com/Linear_channels2/105_1920x1080_HTV.png?w=341%26h=192" />
   </programme>
   <programme channel="105" start="20261202140000 +0000" stop="20261202143000 +0000">
@@ -2291,8 +2292,8 @@
   <programme channel="106" start="20261202130000 +0000" stop="20261202133000 +0000">
     <title>Money Mind</title>
     <episode-num system="xmltv_ns">.31.0</episode-num>
-    <desc>Money Mind is a weekly magazine programme centering on personal finance. Every week, the programme offers tips on how to grow, save and spend your money wisely.</desc>
-    <icon src="https://poster.starhubgo.com/Linear_channels2/106_1920x1080_HTV.png?w=960%26h=540" />
+    <desc>Money moves to save more before the end of 2026. The risks of buying a cheaper home through pasalo in the Philippines. How a 26-year-old bought a S950,000 Singapore condo on her own.</desc>
+    <icon src="https://poster.starhubgo.com/Linear_channels2/106_1920x1080_HTV.png?w=341%26h=192" />
   </programme>
   <programme channel="106" start="20261202133000 +0000" stop="20261202140000 +0000">
     <title>CNA Correspondent</title>
@@ -5096,9 +5097,9 @@
   </programme>
   <programme channel="128" start="20261130183000 +0000" stop="20261130190000 +0000">
     <title>Shayad Yahi Hai Pyaar</title>
-    <episode-num system="xmltv_ns">.45.0</episode-num>
+    <episode-num system="xmltv_ns">.44.0</episode-num>
     <desc>Seeking a fresh start away from toxicity, 35-year-old Preeti falls deeply for Aarav, but the couple must constantly fight harsh social judgment over their age gap.</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062294732/BannerTv?w=960%26h=540" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062410881/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="128" start="20261130190000 +0000" stop="20261130193000 +0000">
     <title>Dr. Aarambhi</title>
@@ -5119,10 +5120,10 @@
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264212/BannerTv?w=960%26h=540" />
   </programme>
   <programme channel="128" start="20261130203000 +0000" stop="20261130210000 +0000">
-    <title>Tuu Juliet Jatt Di</title>
-    <episode-num system="xmltv_ns">.377.0</episode-num>
-    <desc>Another portrayal of the same heartfelt love journey, highlighting charm, humor, and the small emotional conflicts that slowly build into meaningful relationships.</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062294736/BannerTv?w=960%26h=540" />
+    <title>Bareilly Ki Bacchan</title>
+    <episode-num system="xmltv_ns">.132.0</episode-num>
+    <desc>Ambitious Sangam marries the carefree Krishna Bacchan and enters a household of men unaccustomed to living with a woman. Can the new bahu win over the eccentric Bacchan family?</desc>
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264206/BannerTv?w=960%26h=540" />
   </programme>
   <programme channel="128" start="20261130210000 +0000" stop="20261130213000 +0000">
     <title>Mahadev %26 Sons</title>
@@ -5134,13 +5135,13 @@
     <title>Bareilly Ki Bacchan</title>
     <episode-num system="xmltv_ns">.132.0</episode-num>
     <desc>Ambitious Sangam marries the carefree Krishna Bacchan and enters a household of men unaccustomed to living with a woman. Can the new bahu win over the eccentric Bacchan family?</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264206/BannerTv?w=960%26h=540" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264215/BannerTv?w=960%26h=540" />
   </programme>
   <programme channel="128" start="20261130220000 +0000" stop="20261130223000 +0000">
     <title>Bareilly Ki Bacchan</title>
-    <episode-num system="xmltv_ns">.132.0</episode-num>
+    <episode-num system="xmltv_ns">.144.0</episode-num>
     <desc>Ambitious Sangam marries the carefree Krishna Bacchan and enters a household of men unaccustomed to living with a woman. Can the new bahu win over the eccentric Bacchan family?</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264215/BannerTv?w=960%26h=540" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264886/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="128" start="20261130223000 +0000" stop="20261130230000 +0000">
     <title>Queen</title>
@@ -5158,31 +5159,31 @@
     <title>Tuu Juliet Jatt Di</title>
     <episode-num system="xmltv_ns">.377.0</episode-num>
     <desc>Another portrayal of the same heartfelt love journey, highlighting charm, humor, and the small emotional conflicts that slowly build into meaningful relationships.</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062294742/BannerTv?w=341%26h=192" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062294736/BannerTv?w=960%26h=540" />
   </programme>
   <programme channel="128" start="20261201000000 +0000" stop="20261201003000 +0000">
     <title>Shayad Yahi Hai Pyaar</title>
-    <episode-num system="xmltv_ns">.45.0</episode-num>
+    <episode-num system="xmltv_ns">.46.0</episode-num>
     <desc>Seeking a fresh start away from toxicity, 35-year-old Preeti falls deeply for Aarav, but the couple must constantly fight harsh social judgment over their age gap.</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062294743/BannerTv?w=960%26h=540" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264283/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="128" start="20261201003000 +0000" stop="20261201010000 +0000">
     <title>Bareilly Ki Bacchan</title>
-    <episode-num system="xmltv_ns">.132.0</episode-num>
+    <episode-num system="xmltv_ns">.144.0</episode-num>
     <desc>Ambitious Sangam marries the carefree Krishna Bacchan and enters a household of men unaccustomed to living with a woman. Can the new bahu win over the eccentric Bacchan family?</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264216/BannerTv?w=341%26h=192" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264893/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="128" start="20261201010000 +0000" stop="20261201013000 +0000">
     <title>Dr. Aarambhi</title>
-    <episode-num system="xmltv_ns">.238.0</episode-num>
+    <episode-num system="xmltv_ns">.249.0</episode-num>
     <desc>Once an AIPMT topper, Aarambhi's life is now weighed down by marital duties, but deep within her lies a long-lost dream. Will she get a second chance?</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264210/BannerTv?w=341%26h=192" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264845/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="128" start="20261201013000 +0000" stop="20261201020000 +0000">
     <title>Mahadev %26 Sons</title>
-    <episode-num system="xmltv_ns">.241.0</episode-num>
+    <episode-num system="xmltv_ns">.253.0</episode-num>
     <desc>Mahadev is a man of principles, leading a strict household as the family head! But bound to fly high, his children rebel, and a generational clash ensues!</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264214/BannerTv?w=341%26h=192" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264887/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="128" start="20261201020000 +0000" stop="20261201033000 +0000">
     <title>Bigg Boss</title>
@@ -5204,9 +5205,9 @@
   </programme>
   <programme channel="128" start="20261201043000 +0000" stop="20261201050000 +0000">
     <title>Shayad Yahi Hai Pyaar</title>
-    <episode-num system="xmltv_ns">.45.0</episode-num>
+    <episode-num system="xmltv_ns">.46.0</episode-num>
     <desc>Seeking a fresh start away from toxicity, 35-year-old Preeti falls deeply for Aarav, but the couple must constantly fight harsh social judgment over their age gap.</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062294750/BannerTv?w=341%26h=192" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264291/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="128" start="20261201050000 +0000" stop="20261201053000 +0000">
     <title>Tuu Juliet Jatt Di</title>
@@ -5222,9 +5223,9 @@
   </programme>
   <programme channel="128" start="20261201060000 +0000" stop="20261201063000 +0000">
     <title>Dr. Aarambhi</title>
-    <episode-num system="xmltv_ns">.239.0</episode-num>
+    <episode-num system="xmltv_ns">.251.0</episode-num>
     <desc>Once an AIPMT topper, Aarambhi's life is now weighed down by marital duties, but deep within her lies a long-lost dream. Will she get a second chance?</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264230/BannerTv?w=960%26h=540" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264925/BannerTv?w=960%26h=540" />
   </programme>
   <programme channel="128" start="20261201063000 +0000" stop="20261201070000 +0000">
     <title>Queen</title>
@@ -5234,21 +5235,21 @@
   </programme>
   <programme channel="128" start="20261201070000 +0000" stop="20261201073000 +0000">
     <title>Bareilly Ki Bacchan</title>
-    <episode-num system="xmltv_ns">.133.0</episode-num>
+    <episode-num system="xmltv_ns">.146.0</episode-num>
     <desc>Ambitious Sangam marries the carefree Krishna Bacchan and enters a household of men unaccustomed to living with a woman. Can the new bahu win over the eccentric Bacchan family?</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264232/BannerTv?w=960%26h=540" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264973/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="128" start="20261201073000 +0000" stop="20261201080000 +0000">
     <title>Shayad Yahi Hai Pyaar</title>
-    <episode-num system="xmltv_ns">.46.0</episode-num>
+    <episode-num system="xmltv_ns">.48.0</episode-num>
     <desc>Seeking a fresh start away from toxicity, 35-year-old Preeti falls deeply for Aarav, but the couple must constantly fight harsh social judgment over their age gap.</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264283/BannerTv?w=341%26h=192" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264365/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="128" start="20261201080000 +0000" stop="20261201083000 +0000">
     <title>Mahadev %26 Sons</title>
-    <episode-num system="xmltv_ns">.242.0</episode-num>
+    <episode-num system="xmltv_ns">.255.0</episode-num>
     <desc>Mahadev is a man of principles, leading a strict household as the family head! But bound to fly high, his children rebel, and a generational clash ensues!</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264234/BannerTv?w=341%26h=192" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264975/BannerTv?w=960%26h=540" />
   </programme>
   <programme channel="128" start="20261201083000 +0000" stop="20261201090000 +0000">
     <title>Tuu Juliet Jatt Di</title>
@@ -5264,21 +5265,21 @@
   </programme>
   <programme channel="128" start="20261201093000 +0000" stop="20261201100000 +0000">
     <title>Bareilly Ki Bacchan</title>
-    <episode-num system="xmltv_ns">.133.0</episode-num>
+    <episode-num system="xmltv_ns">.146.0</episode-num>
     <desc>Ambitious Sangam marries the carefree Krishna Bacchan and enters a household of men unaccustomed to living with a woman. Can the new bahu win over the eccentric Bacchan family?</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264237/BannerTv?w=960%26h=540" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264978/BannerTv?w=960%26h=540" />
   </programme>
   <programme channel="128" start="20261201100000 +0000" stop="20261201103000 +0000">
     <title>Mahadev %26 Sons</title>
-    <episode-num system="xmltv_ns">.242.0</episode-num>
+    <episode-num system="xmltv_ns">.255.0</episode-num>
     <desc>Mahadev is a man of principles, leading a strict household as the family head! But bound to fly high, his children rebel, and a generational clash ensues!</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264238/BannerTv?w=341%26h=192" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264979/BannerTv?w=960%26h=540" />
   </programme>
   <programme channel="128" start="20261201103000 +0000" stop="20261201110000 +0000">
     <title>Shayad Yahi Hai Pyaar</title>
-    <episode-num system="xmltv_ns">.46.0</episode-num>
+    <episode-num system="xmltv_ns">.48.0</episode-num>
     <desc>Seeking a fresh start away from toxicity, 35-year-old Preeti falls deeply for Aarav, but the couple must constantly fight harsh social judgment over their age gap.</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264291/BannerTv?w=341%26h=192" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264371/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="128" start="20261201110000 +0000" stop="20261201113000 +0000">
     <title>Tuu Juliet Jatt Di</title>
@@ -5294,9 +5295,9 @@
   </programme>
   <programme channel="128" start="20261201120000 +0000" stop="20261201123000 +0000">
     <title>Dr. Aarambhi</title>
-    <episode-num system="xmltv_ns">.239.0</episode-num>
+    <episode-num system="xmltv_ns">.251.0</episode-num>
     <desc>Once an AIPMT topper, Aarambhi's life is now weighed down by marital duties, but deep within her lies a long-lost dream. Will she get a second chance?</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264242/BannerTv?w=960%26h=540" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264937/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="128" start="20261201123000 +0000" stop="20261201130000 +0000">
     <title>Queen</title>
@@ -5306,9 +5307,9 @@
   </programme>
   <programme channel="128" start="20261201130000 +0000" stop="20261201133000 +0000">
     <title>Bareilly Ki Bacchan</title>
-    <episode-num system="xmltv_ns">.133.0</episode-num>
+    <episode-num system="xmltv_ns">.146.0</episode-num>
     <desc>Ambitious Sangam marries the carefree Krishna Bacchan and enters a household of men unaccustomed to living with a woman. Can the new bahu win over the eccentric Bacchan family?</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264244/BannerTv?w=960%26h=540" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264985/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="128" start="20261201133000 +0000" stop="20261201150000 +0000">
     <title>Bigg Boss</title>
@@ -5324,9 +5325,9 @@
   </programme>
   <programme channel="128" start="20261201153000 +0000" stop="20261201160000 +0000">
     <title>Shayad Yahi Hai Pyaar</title>
-    <episode-num system="xmltv_ns">.46.0</episode-num>
+    <episode-num system="xmltv_ns">.48.0</episode-num>
     <desc>Seeking a fresh start away from toxicity, 35-year-old Preeti falls deeply for Aarav, but the couple must constantly fight harsh social judgment over their age gap.</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264297/BannerTv?w=960%26h=540" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264379/BannerTv?w=960%26h=540" />
   </programme>
   <programme channel="128" start="20261201160000 +0000" stop="20261201163000 +0000">
     <title>Tuu Juliet Jatt Di</title>
@@ -5336,15 +5337,15 @@
   </programme>
   <programme channel="128" start="20261201163000 +0000" stop="20261201170000 +0000">
     <title>Mahadev %26 Sons</title>
-    <episode-num system="xmltv_ns">.242.0</episode-num>
+    <episode-num system="xmltv_ns">.255.0</episode-num>
     <desc>Mahadev is a man of principles, leading a strict household as the family head! But bound to fly high, his children rebel, and a generational clash ensues!</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264249/BannerTv?w=341%26h=192" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264992/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="128" start="20261201170000 +0000" stop="20261201173000 +0000">
     <title>Bareilly Ki Bacchan</title>
-    <episode-num system="xmltv_ns">.133.0</episode-num>
+    <episode-num system="xmltv_ns">.146.0</episode-num>
     <desc>Ambitious Sangam marries the carefree Krishna Bacchan and enters a household of men unaccustomed to living with a woman. Can the new bahu win over the eccentric Bacchan family?</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264250/BannerTv?w=960%26h=540" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264988/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="128" start="20261201173000 +0000" stop="20261201180000 +0000">
     <title>Mannat 2: Har Khushi Paane Ki</title>
@@ -5360,15 +5361,15 @@
   </programme>
   <programme channel="128" start="20261201183000 +0000" stop="20261201190000 +0000">
     <title>Shayad Yahi Hai Pyaar</title>
-    <episode-num system="xmltv_ns">.46.0</episode-num>
+    <episode-num system="xmltv_ns">.48.0</episode-num>
     <desc>Seeking a fresh start away from toxicity, 35-year-old Preeti falls deeply for Aarav, but the couple must constantly fight harsh social judgment over their age gap.</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264308/BannerTv?w=960%26h=540" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264385/BannerTv?w=960%26h=540" />
   </programme>
   <programme channel="128" start="20261201190000 +0000" stop="20261201193000 +0000">
     <title>Dr. Aarambhi</title>
-    <episode-num system="xmltv_ns">.239.0</episode-num>
+    <episode-num system="xmltv_ns">.251.0</episode-num>
     <desc>Once an AIPMT topper, Aarambhi's life is now weighed down by marital duties, but deep within her lies a long-lost dream. Will she get a second chance?</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264254/BannerTv?w=341%26h=192" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264940/BannerTv?w=960%26h=540" />
   </programme>
   <programme channel="128" start="20261201193000 +0000" stop="20261201200000 +0000">
     <title>Mannat 2: Har Khushi Paane Ki</title>
@@ -5390,21 +5391,21 @@
   </programme>
   <programme channel="128" start="20261201210000 +0000" stop="20261201213000 +0000">
     <title>Mahadev %26 Sons</title>
-    <episode-num system="xmltv_ns">.242.0</episode-num>
+    <episode-num system="xmltv_ns">.255.0</episode-num>
     <desc>Mahadev is a man of principles, leading a strict household as the family head! But bound to fly high, his children rebel, and a generational clash ensues!</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264258/BannerTv?w=960%26h=540" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062265001/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="128" start="20261201213000 +0000" stop="20261201220000 +0000">
     <title>Bareilly Ki Bacchan</title>
-    <episode-num system="xmltv_ns">.133.0</episode-num>
+    <episode-num system="xmltv_ns">.146.0</episode-num>
     <desc>Ambitious Sangam marries the carefree Krishna Bacchan and enters a household of men unaccustomed to living with a woman. Can the new bahu win over the eccentric Bacchan family?</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264259/BannerTv?w=341%26h=192" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264993/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="128" start="20261201220000 +0000" stop="20261201223000 +0000">
     <title>Bareilly Ki Bacchan</title>
-    <episode-num system="xmltv_ns">.133.0</episode-num>
+    <episode-num system="xmltv_ns">.146.0</episode-num>
     <desc>Ambitious Sangam marries the carefree Krishna Bacchan and enters a household of men unaccustomed to living with a woman. Can the new bahu win over the eccentric Bacchan family?</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264260/BannerTv?w=341%26h=192" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062265045/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="128" start="20261201223000 +0000" stop="20261201230000 +0000">
     <title>Queen</title>
@@ -5426,27 +5427,27 @@
   </programme>
   <programme channel="128" start="20261202000000 +0000" stop="20261202003000 +0000">
     <title>Shayad Yahi Hai Pyaar</title>
-    <episode-num system="xmltv_ns">.46.0</episode-num>
+    <episode-num system="xmltv_ns">.48.0</episode-num>
     <desc>Seeking a fresh start away from toxicity, 35-year-old Preeti falls deeply for Aarav, but the couple must constantly fight harsh social judgment over their age gap.</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264315/BannerTv?w=960%26h=540" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264430/BannerTv?w=960%26h=540" />
   </programme>
   <programme channel="128" start="20261202003000 +0000" stop="20261202010000 +0000">
     <title>Bareilly Ki Bacchan</title>
-    <episode-num system="xmltv_ns">.133.0</episode-num>
+    <episode-num system="xmltv_ns">.146.0</episode-num>
     <desc>Ambitious Sangam marries the carefree Krishna Bacchan and enters a household of men unaccustomed to living with a woman. Can the new bahu win over the eccentric Bacchan family?</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264265/BannerTv?w=341%26h=192" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062265058/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="128" start="20261202010000 +0000" stop="20261202013000 +0000">
     <title>Dr. Aarambhi</title>
-    <episode-num system="xmltv_ns">.239.0</episode-num>
+    <episode-num system="xmltv_ns">.251.0</episode-num>
     <desc>Once an AIPMT topper, Aarambhi's life is now weighed down by marital duties, but deep within her lies a long-lost dream. Will she get a second chance?</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264266/BannerTv?w=960%26h=540" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264951/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="128" start="20261202013000 +0000" stop="20261202020000 +0000">
     <title>Mahadev %26 Sons</title>
-    <episode-num system="xmltv_ns">.242.0</episode-num>
+    <episode-num system="xmltv_ns">.255.0</episode-num>
     <desc>Mahadev is a man of principles, leading a strict household as the family head! But bound to fly high, his children rebel, and a generational clash ensues!</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264267/BannerTv?w=960%26h=540" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062265070/BannerTv?w=960%26h=540" />
   </programme>
   <programme channel="128" start="20261202020000 +0000" stop="20261202033000 +0000">
     <title>Bigg Boss</title>
@@ -5468,9 +5469,9 @@
   </programme>
   <programme channel="128" start="20261202043000 +0000" stop="20261202050000 +0000">
     <title>Shayad Yahi Hai Pyaar</title>
-    <episode-num system="xmltv_ns">.46.0</episode-num>
+    <episode-num system="xmltv_ns">.48.0</episode-num>
     <desc>Seeking a fresh start away from toxicity, 35-year-old Preeti falls deeply for Aarav, but the couple must constantly fight harsh social judgment over their age gap.</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062294794/BannerTv?w=341%26h=192" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264447/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="128" start="20261202050000 +0000" stop="20261202053000 +0000">
     <title>Tuu Juliet Jatt Di</title>
@@ -5486,9 +5487,9 @@
   </programme>
   <programme channel="128" start="20261202060000 +0000" stop="20261202063000 +0000">
     <title>Dr. Aarambhi</title>
-    <episode-num system="xmltv_ns">.240.0</episode-num>
+    <episode-num system="xmltv_ns">.252.0</episode-num>
     <desc>Once an AIPMT topper, Aarambhi's life is now weighed down by marital duties, but deep within her lies a long-lost dream. Will she get a second chance?</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264274/BannerTv?w=341%26h=192" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264971/BannerTv?w=960%26h=540" />
   </programme>
   <programme channel="128" start="20261202063000 +0000" stop="20261202070000 +0000">
     <title>Queen</title>
@@ -5498,21 +5499,21 @@
   </programme>
   <programme channel="128" start="20261202070000 +0000" stop="20261202073000 +0000">
     <title>Bareilly Ki Bacchan</title>
-    <episode-num system="xmltv_ns">.134.0</episode-num>
+    <episode-num system="xmltv_ns">.147.0</episode-num>
     <desc>Ambitious Sangam marries the carefree Krishna Bacchan and enters a household of men unaccustomed to living with a woman. Can the new bahu win over the eccentric Bacchan family?</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264276/BannerTv?w=960%26h=540" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062265095/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="128" start="20261202073000 +0000" stop="20261202080000 +0000">
     <title>Shayad Yahi Hai Pyaar</title>
-    <episode-num system="xmltv_ns">.47.0</episode-num>
+    <episode-num system="xmltv_ns">.49.0</episode-num>
     <desc>Seeking a fresh start away from toxicity, 35-year-old Preeti falls deeply for Aarav, but the couple must constantly fight harsh social judgment over their age gap.</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264321/BannerTv?w=341%26h=192" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264484/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="128" start="20261202080000 +0000" stop="20261202083000 +0000">
     <title>Mahadev %26 Sons</title>
-    <episode-num system="xmltv_ns">.243.0</episode-num>
+    <episode-num system="xmltv_ns">.256.0</episode-num>
     <desc>Mahadev is a man of principles, leading a strict household as the family head! But bound to fly high, his children rebel, and a generational clash ensues!</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264278/BannerTv?w=341%26h=192" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062265097/BannerTv?w=960%26h=540" />
   </programme>
   <programme channel="128" start="20261202083000 +0000" stop="20261202090000 +0000">
     <title>Tuu Juliet Jatt Di</title>
@@ -5528,21 +5529,21 @@
   </programme>
   <programme channel="128" start="20261202093000 +0000" stop="20261202100000 +0000">
     <title>Bareilly Ki Bacchan</title>
-    <episode-num system="xmltv_ns">.134.0</episode-num>
+    <episode-num system="xmltv_ns">.147.0</episode-num>
     <desc>Ambitious Sangam marries the carefree Krishna Bacchan and enters a household of men unaccustomed to living with a woman. Can the new bahu win over the eccentric Bacchan family?</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264281/BannerTv?w=341%26h=192" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062265107/BannerTv?w=960%26h=540" />
   </programme>
   <programme channel="128" start="20261202100000 +0000" stop="20261202103000 +0000">
     <title>Mahadev %26 Sons</title>
-    <episode-num system="xmltv_ns">.243.0</episode-num>
+    <episode-num system="xmltv_ns">.256.0</episode-num>
     <desc>Mahadev is a man of principles, leading a strict household as the family head! But bound to fly high, his children rebel, and a generational clash ensues!</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264282/BannerTv?w=341%26h=192" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062265101/BannerTv?w=960%26h=540" />
   </programme>
   <programme channel="128" start="20261202103000 +0000" stop="20261202110000 +0000">
     <title>Shayad Yahi Hai Pyaar</title>
-    <episode-num system="xmltv_ns">.47.0</episode-num>
+    <episode-num system="xmltv_ns">.49.0</episode-num>
     <desc>Seeking a fresh start away from toxicity, 35-year-old Preeti falls deeply for Aarav, but the couple must constantly fight harsh social judgment over their age gap.</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264327/BannerTv?w=341%26h=192" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264490/BannerTv?w=960%26h=540" />
   </programme>
   <programme channel="128" start="20261202110000 +0000" stop="20261202113000 +0000">
     <title>Tuu Juliet Jatt Di</title>
@@ -5558,9 +5559,9 @@
   </programme>
   <programme channel="128" start="20261202120000 +0000" stop="20261202123000 +0000">
     <title>Dr. Aarambhi</title>
-    <episode-num system="xmltv_ns">.240.0</episode-num>
+    <episode-num system="xmltv_ns">.252.0</episode-num>
     <desc>Once an AIPMT topper, Aarambhi's life is now weighed down by marital duties, but deep within her lies a long-lost dream. Will she get a second chance?</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264286/BannerTv?w=341%26h=192" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264983/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="128" start="20261202123000 +0000" stop="20261202130000 +0000">
     <title>Queen</title>
@@ -5570,9 +5571,9 @@
   </programme>
   <programme channel="128" start="20261202130000 +0000" stop="20261202133000 +0000">
     <title>Bareilly Ki Bacchan</title>
-    <episode-num system="xmltv_ns">.134.0</episode-num>
+    <episode-num system="xmltv_ns">.147.0</episode-num>
     <desc>Ambitious Sangam marries the carefree Krishna Bacchan and enters a household of men unaccustomed to living with a woman. Can the new bahu win over the eccentric Bacchan family?</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264288/BannerTv?w=960%26h=540" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062265115/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="128" start="20261202133000 +0000" stop="20261202150000 +0000">
     <title>Bigg Boss</title>
@@ -5588,9 +5589,9 @@
   </programme>
   <programme channel="128" start="20261202153000 +0000" stop="20261202160000 +0000">
     <title>Shayad Yahi Hai Pyaar</title>
-    <episode-num system="xmltv_ns">.47.0</episode-num>
+    <episode-num system="xmltv_ns">.49.0</episode-num>
     <desc>Seeking a fresh start away from toxicity, 35-year-old Preeti falls deeply for Aarav, but the couple must constantly fight harsh social judgment over their age gap.</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264335/BannerTv?w=960%26h=540" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062264500/BannerTv?w=960%26h=540" />
   </programme>
   <programme channel="130" start="20261130153000 +0000" stop="20261130180000 +0000">
     <title>Movie</title>
@@ -8000,22 +8001,22 @@
     <desc>Unemployed lawyer goes to extreme measures for money to fund mother's surgery. Release Year: 2022 Director: Abhinav Sunder Nayak</desc>
     <icon src="https://poster.starhubgo.com/Linear_channels2/140_1920x1080_HTV.png?w=341%26h=192" />
   </programme>
-  <programme channel="140" start="20261201163000 +0000" stop="20261201193000 +0000">
+  <programme channel="140" start="20261201163000 +0000" stop="20261201191000 +0000">
     <title>Oozham</title>
     <desc>After witnessing his family's murder over a video call, Surya vows to avenge their deaths. His fiancee, Gayathri, mourning her brother's death, is ready to assist him. Release Year: 2016 Director: Jeethu Joseph</desc>
     <icon src="https://poster.starhubgo.com/Linear_channels2/140_1920x1080_HTV.png?w=341%26h=192" />
   </programme>
-  <programme channel="140" start="20261201193000 +0000" stop="20261201213000 +0000">
+  <programme channel="140" start="20261201191000 +0000" stop="20261201210000 +0000">
     <title>Kadha Samvidhanam Kunchacko</title>
     <desc>Kunchacko, a millionaire with a shady past, tries to turn over a new leaf, but discovers that changing his ways is tougher than he expected. Release Year: 2009 Director: Haridas Kesavan</desc>
     <icon src="https://poster.starhubgo.com/Linear_channels2/140_1920x1080_HTV.png?w=341%26h=192" />
   </programme>
-  <programme channel="140" start="20261201213000 +0000" stop="20261201233000 +0000">
+  <programme channel="140" start="20261201210000 +0000" stop="20261201232000 +0000">
     <title>Chacko Randaman</title>
     <desc>In Thenkasimangalam, Chako and Gopi's families, long-time rivals, intensify their feud after unexpected events, leading to plots against each other. Release Year: 2006 Director: Sunil Karayattukara</desc>
     <icon src="https://poster.starhubgo.com/Linear_channels2/140_1920x1080_HTV.png?w=341%26h=192" />
   </programme>
-  <programme channel="140" start="20261201233000 +0000" stop="20261202013000 +0000">
+  <programme channel="140" start="20261201232000 +0000" stop="20261202013000 +0000">
     <title>Honey Bee</title>
     <desc>Sebastian and Angel elope, angering her brothers in their shared music band. Release Year: 2013 Director: Lal Jr.</desc>
     <icon src="https://poster.starhubgo.com/Linear_channels2/140_1920x1080_HTV.png?w=341%26h=192" />
@@ -10838,10 +10839,15 @@
     <desc>Badminton Weekly discusses about the standout moments from the tour, as well as insights, unforgettable matches and close shaves as players make their final push to become champion in their own right.</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062235640/Poster?w=960" />
   </programme>
-  <programme channel="201" start="20261201113000 +0000" stop="20261201160000 +0000">
+  <programme channel="201" start="20261201113000 +0000" stop="20261201150000 +0000">
     <title>Mosconi Cup 2026</title>
     <desc>The Mosconi Cup is an annual nine-ball pool tournament contested between teams representing Europe and the United States. Named after American pool legend Willie Mosconi, it is a team event featuring five players per side competing in singles, doubles, and team matches. Each match is a race to five racks, and the first team to reach 11 points wins the cup.</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062235641/BannerTv?w=341%26h=192" />
+  </programme>
+  <programme channel="201" start="20261201150000 +0000" stop="20261201160000 +0000">
+    <title>In The Frame</title>
+    <desc>Get to know what makes the players tick, stories behind the scenes and deep insights into who the players as they compete on the World Snooker Tour</desc>
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062235688/Poster?w=960" />
   </programme>
   <programme channel="201" start="20261201160000 +0000" stop="20261201210000 +0000">
     <title>Reyes Cup 2026</title>
@@ -10926,7 +10932,7 @@
   <programme channel="202" start="20261201000000 +0000" stop="20261201043000 +0000">
     <title>BWF World Championships 2026 QF Session 2 (Court 1)</title>
     <desc>The BWF World Championships is a badminton tournament organized by the Badminton World Federation. It's the most prestigious badminton competition, offering the most ranking points, along with the Summer Olympics badminton events.</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062376776/BannerTv?w=341%26h=192" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062422252/BannerTv?w=960%26h=540" />
   </programme>
   <programme channel="202" start="20261201043000 +0000" stop="20261201050000 +0000">
     <title>Invincible 2026</title>
@@ -10936,7 +10942,7 @@
   <programme channel="202" start="20261201050000 +0000" stop="20261201093000 +0000">
     <title>BWF World Championships 2026 QF Session 1 (Court 2)</title>
     <desc>The BWF World Championships is a badminton tournament organized by the Badminton World Federation. It's the most prestigious badminton competition, offering the most ranking points, along with the Summer Olympics badminton events.</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062376778/BannerTv?w=960%26h=540" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062422254/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="202" start="20261201093000 +0000" stop="20261201103000 +0000">
     <title>The Ultimate Fighter Season 34</title>
@@ -10951,7 +10957,7 @@
   <programme channel="202" start="20261201110000 +0000" stop="20261201153000 +0000">
     <title>BWF World Championships 2026 QF Session 2 (Court 2)</title>
     <desc>The BWF World Championships is a badminton tournament organized by the Badminton World Federation. It's the most prestigious badminton competition, offering the most ranking points, along with the Summer Olympics badminton events.</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062376781/BannerTv?w=341%26h=192" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062422257/BannerTv?w=960%26h=540" />
   </programme>
   <programme channel="202" start="20261201153000 +0000" stop="20261201160000 +0000">
     <title>The Football Review 2026</title>
@@ -10991,7 +10997,7 @@
   <programme channel="202" start="20261202020000 +0000" stop="20261202063000 +0000">
     <title>BWF World Championships 2026 QF Session 2 (Court 2)</title>
     <desc>The BWF World Championships is a badminton tournament organized by the Badminton World Federation. It's the most prestigious badminton competition, offering the most ranking points, along with the Summer Olympics badminton events.</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062376789/BannerTv?w=341%26h=192" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062422265/BannerTv?w=960%26h=540" />
   </programme>
   <programme channel="202" start="20261202063000 +0000" stop="20261202070000 +0000">
     <title>The Football Review 2026</title>
@@ -11021,7 +11027,7 @@
   <programme channel="202" start="20261202110000 +0000" stop="20261202160000 +0000">
     <title>BWF World Championships 2026 SF Session 1</title>
     <desc>The BWF World Championships is a badminton tournament organized by the Badminton World Federation. It's the most prestigious badminton competition, offering the most ranking points, along with the Summer Olympics badminton events.</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062376795/BannerTv?w=341%26h=192" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062422271/BannerTv?w=960%26h=540" />
   </programme>
   <programme channel="203" start="20261130160000 +0000" stop="20261130220000 +0000">
     <title>End of Transmission</title>
@@ -12606,7 +12612,7 @@
   <programme channel="221" start="20261201090000 +0000" stop="20261201100000 +0000">
     <title>1-TO-11</title>
     <episode-num system="xmltv_ns">.3.0</episode-num>
-    <desc>Gabby Agbonlahor sits down for 1-to-11 to reveal his ultimate Aston Villa lineup, made up of the teammates he played alongside. A true one-club man, Gabby reflects on his journey from academy prospect to first-team star, sharing stories of the players who made the biggest impact during his time at Villa Park. His Villa XI is full of character, quality, and claret-and-blue pride.</desc>
+    <desc>Gabby Agbonlahor sits down for 1-to-11 to reveal his ultimate Aston Villa lineup, made up of the teammates he played alongside. A true one-club man, Gabby reflects on his journey from academy prospect to first-team star, sharing stories of the players who</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062310187/BannerTv?w=960%26h=540" />
   </programme>
   <programme channel="221" start="20261201100000 +0000" stop="20261201103000 +0000">
@@ -12633,7 +12639,7 @@
   <programme channel="221" start="20261201130000 +0000" stop="20261201140000 +0000">
     <title>1-TO-11</title>
     <episode-num system="xmltv_ns">.3.0</episode-num>
-    <desc>Gabby Agbonlahor sits down for 1-to-11 to reveal his ultimate Aston Villa lineup, made up of the teammates he played alongside. A true one-club man, Gabby reflects on his journey from academy prospect to first-team star, sharing stories of the players who made the biggest impact during his time at Villa Park. His Villa XI is full of character, quality, and claret-and-blue pride.</desc>
+    <desc>Gabby Agbonlahor sits down for 1-to-11 to reveal his ultimate Aston Villa lineup, made up of the teammates he played alongside. A true one-club man, Gabby reflects on his journey from academy prospect to first-team star, sharing stories of the players who</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062310192/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="221" start="20261201140000 +0000" stop="20261201143000 +0000">
@@ -12666,13 +12672,13 @@
   <programme channel="221" start="20261201163000 +0000" stop="20261201170000 +0000">
     <title>PL STORIES</title>
     <episode-num system="xmltv_ns">.25.0</episode-num>
-    <desc>Frank Lampard reflects on an illustrious playing career that saw him become Chelsea's all-time leading goalscorer and one of England's greatest midfielders. From his early days at West Ham to Champions League glory at Stamford Bridge, he revisits the defining moments of his career. Now managing Coventry City, Lampard reveals how his experiences as a player are shaping his ambitions from the touchline.</desc>
+    <desc>Frank Lampard reflects on an illustrious playing career that saw him become Chelsea's all-time leading goalscorer and one of England's greatest midfielders. From his early days at West Ham to Champions League glory at Stamford Bridge, he revisits the defi</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062310198/BannerTv?w=960%26h=540" />
   </programme>
   <programme channel="221" start="20261201170000 +0000" stop="20261201180000 +0000">
     <title>1-TO-11</title>
     <episode-num system="xmltv_ns">.3.0</episode-num>
-    <desc>Gabby Agbonlahor sits down for 1-to-11 to reveal his ultimate Aston Villa lineup, made up of the teammates he played alongside. A true one-club man, Gabby reflects on his journey from academy prospect to first-team star, sharing stories of the players who made the biggest impact during his time at Villa Park. His Villa XI is full of character, quality, and claret-and-blue pride.</desc>
+    <desc>Gabby Agbonlahor sits down for 1-to-11 to reveal his ultimate Aston Villa lineup, made up of the teammates he played alongside. A true one-club man, Gabby reflects on his journey from academy prospect to first-team star, sharing stories of the players who</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062310199/BannerTv?w=960%26h=540" />
   </programme>
   <programme channel="221" start="20261201180000 +0000" stop="20261201190000 +0000">
@@ -12683,7 +12689,7 @@
   </programme>
   <programme channel="221" start="20261201190000 +0000" stop="20261201195000 +0000">
     <title>PREMIER LEAGUE LIVE</title>
-    <desc>Premier League Live is our flagship programme, providing a fully wrapped studio show with debate, analysis and reaction from every Premier League matchday.</desc>
+    <desc>Highlight match action from the Premier League's 2026/27 season.</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062310201/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="221" start="20261201195000 +0000" stop="20261201220000 +0000">
@@ -12699,7 +12705,7 @@
   <programme channel="221" start="20261201223000 +0000" stop="20261201230000 +0000">
     <title>PL STORIES</title>
     <episode-num system="xmltv_ns">.25.0</episode-num>
-    <desc>Frank Lampard reflects on an illustrious playing career that saw him become Chelsea's all-time leading goalscorer and one of England's greatest midfielders. From his early days at West Ham to Champions League glory at Stamford Bridge, he revisits the defining moments of his career. Now managing Coventry City, Lampard reveals how his experiences as a player are shaping his ambitions from the touchline.</desc>
+    <desc>Frank Lampard reflects on an illustrious playing career that saw him become Chelsea's all-time leading goalscorer and one of England's greatest midfielders. From his early days at West Ham to Champions League glory at Stamford Bridge, he revisits the defi</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062310204/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="221" start="20261201230000 +0000" stop="20261201233000 +0000">
@@ -12711,13 +12717,13 @@
   <programme channel="221" start="20261201233000 +0000" stop="20261202003000 +0000">
     <title>1-TO-11</title>
     <episode-num system="xmltv_ns">.3.0</episode-num>
-    <desc>Gabby Agbonlahor sits down for 1-to-11 to reveal his ultimate Aston Villa lineup, made up of the teammates he played alongside. A true one-club man, Gabby reflects on his journey from academy prospect to first-team star, sharing stories of the players who made the biggest impact during his time at Villa Park. His Villa XI is full of character, quality, and claret-and-blue pride.</desc>
+    <desc>Gabby Agbonlahor sits down for 1-to-11 to reveal his ultimate Aston Villa lineup, made up of the teammates he played alongside. A true one-club man, Gabby reflects on his journey from academy prospect to first-team star, sharing stories of the players who</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062310206/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="221" start="20261202003000 +0000" stop="20261202010000 +0000">
     <title>PL STORIES</title>
     <episode-num system="xmltv_ns">.22.0</episode-num>
-    <desc>Aston Villa's 1992/93 season had all the ingredients of a defining football story. Through special behind-the-scenes footage, PL Stories takes viewers inside Ron Atkinson's Villa, revealing the characters, camaraderie and mounting pressure of a gripping title challenge. From the dressing room to the drama on the pitch, this is the inside story of Villa's pursuit of the first Premier League crown.</desc>
+    <desc>Aston Villa's 1992/93 season had all the ingredients of a defining football story. Through special behind-the-scenes footage, PL Stories takes viewers inside Ron Atkinson's Villa, revealing the characters, camaraderie and mounting pressure of a gripping t</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062310207/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="221" start="20261202010000 +0000" stop="20261202013000 +0000">
@@ -12734,13 +12740,13 @@
   <programme channel="221" start="20261202020000 +0000" stop="20261202023000 +0000">
     <title>PL STORIES</title>
     <episode-num system="xmltv_ns">.11.0</episode-num>
-    <desc>We follow Coventry City as they prepare for a long-awaited return to the Premier League, ending a 25-year absence from English football's top flight. With exclusive access during the club's pre-season training camp in Málaga, we go behind the scenes as players and staff build towards a landmark campaign filled with anticipation and expectation.  Alongside the preparations for the future, we reflect on the remarkable journey that has brought the Sky Blues back to the Premier League. From unforget</desc>
+    <desc>We follow Coventry City as they prepare for a long-awaited return to the Premier League, ending a 25-year absence from English football's top flight. With exclusive access during the club's pre-season training camp in Málaga, we go behind the scenes as pl</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062310210/BannerTv?w=960%26h=540" />
   </programme>
   <programme channel="221" start="20261202023000 +0000" stop="20261202030000 +0000">
     <title>PL STORIES</title>
     <episode-num system="xmltv_ns">.25.0</episode-num>
-    <desc>Frank Lampard reflects on an illustrious playing career that saw him become Chelsea's all-time leading goalscorer and one of England's greatest midfielders. From his early days at West Ham to Champions League glory at Stamford Bridge, he revisits the defining moments of his career. Now managing Coventry City, Lampard reveals how his experiences as a player are shaping his ambitions from the touchline.</desc>
+    <desc>Frank Lampard reflects on an illustrious playing career that saw him become Chelsea's all-time leading goalscorer and one of England's greatest midfielders. From his early days at West Ham to Champions League glory at Stamford Bridge, he revisits the defi</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062310211/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="221" start="20261202030000 +0000" stop="20261202033000 +0000">
@@ -12757,7 +12763,7 @@
   <programme channel="221" start="20261202053000 +0000" stop="20261202060000 +0000">
     <title>THE BIG INTERVIEW</title>
     <episode-num system="xmltv_ns">.10.0</episode-num>
-    <desc>At just 16 years and 361 days old, Rio Ngumoha became Liverpool's youngest ever goalscorer, scoring a 100th minute winner on his Premier League debut at Newcastle. The records kept on falling in the 2025/26 season as the young winger went from wonderkid to first team regular. The East Londoner reflects on his meteoric rise and the importance of family support along the way.</desc>
+    <desc>At just 16 years and 361 days old, Rio Ngumoha became Liverpool's youngest ever goalscorer, scoring a 100th minute winner on his Premier League debut at Newcastle. The records kept on falling in the 2025/26 season as the young winger went from wonderkid t</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062310214/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="221" start="20261202060000 +0000" stop="20261202063000 +0000">
@@ -12774,13 +12780,13 @@
   <programme channel="221" start="20261202070000 +0000" stop="20261202073000 +0000">
     <title>PL STORIES</title>
     <episode-num system="xmltv_ns">.22.0</episode-num>
-    <desc>Aston Villa's 1992/93 season had all the ingredients of a defining football story. Through special behind-the-scenes footage, PL Stories takes viewers inside Ron Atkinson's Villa, revealing the characters, camaraderie and mounting pressure of a gripping title challenge. From the dressing room to the drama on the pitch, this is the inside story of Villa's pursuit of the first Premier League crown.</desc>
+    <desc>Aston Villa's 1992/93 season had all the ingredients of a defining football story. Through special behind-the-scenes footage, PL Stories takes viewers inside Ron Atkinson's Villa, revealing the characters, camaraderie and mounting pressure of a gripping t</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062310217/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="221" start="20261202073000 +0000" stop="20261202083000 +0000">
     <title>1-TO-11</title>
     <episode-num system="xmltv_ns">.3.0</episode-num>
-    <desc>Gabby Agbonlahor sits down for 1-to-11 to reveal his ultimate Aston Villa lineup, made up of the teammates he played alongside. A true one-club man, Gabby reflects on his journey from academy prospect to first-team star, sharing stories of the players who made the biggest impact during his time at Villa Park. His Villa XI is full of character, quality, and claret-and-blue pride.</desc>
+    <desc>Gabby Agbonlahor sits down for 1-to-11 to reveal his ultimate Aston Villa lineup, made up of the teammates he played alongside. A true one-club man, Gabby reflects on his journey from academy prospect to first-team star, sharing stories of the players who</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062310218/BannerTv?w=960%26h=540" />
   </programme>
   <programme channel="221" start="20261202083000 +0000" stop="20261202090000 +0000">
@@ -12792,7 +12798,7 @@
   <programme channel="221" start="20261202090000 +0000" stop="20261202093000 +0000">
     <title>PL STORIES</title>
     <episode-num system="xmltv_ns">.19.0</episode-num>
-    <desc>Once the last line of defence, today's goalkeeper is expected to be so much more. From sweeper-keepers to playing out under pressure, we explore the innovations, characters and changing demands that have revolutionised one of football's most fascinating positions.</desc>
+    <desc>Once the last line of defence, today's goalkeeper is expected to be so much more. From sweeper-keepers to playing out under pressure, we explore the innovations, characters and changing demands that have revolutionised one of football's most fascinating p</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062310220/BannerTv?w=960%26h=540" />
   </programme>
   <programme channel="221" start="20261202093000 +0000" stop="20261202100000 +0000">
@@ -12803,13 +12809,13 @@
   <programme channel="221" start="20261202100000 +0000" stop="20261202103000 +0000">
     <title>THE BIG INTERVIEW</title>
     <episode-num system="xmltv_ns">.12.0</episode-num>
-    <desc>Alan Shearer reflects on a childhood where his eye for goal came naturally, and led to a career that ended with him setting a Premier League goalscoring record that remains unchallenged. The former Southampton, Blackburn and Newcastle man explains what makes a great striker, and reveals a piece of advice that he's passed on to a Premier League star of today</desc>
+    <desc>Alan Shearer reflects on a childhood where his eye for goal came naturally, and led to a career that ended with him setting a Premier League goalscoring record that remains unchallenged. The former Southampton, Blackburn and Newcastle man explains what ma</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062310222/BannerTv?w=960%26h=540" />
   </programme>
   <programme channel="221" start="20261202103000 +0000" stop="20261202110000 +0000">
     <title>THE BIG INTERVIEW</title>
     <episode-num system="xmltv_ns">.13.0</episode-num>
-    <desc>Alex Scott is the star that might never have been. Flying each weekend from his home island of Guernsey to Southampton's academy, Scott's love for the game was truly tested. His persistence in achieving his dream paid off though, and led to the start of a journey that now sees him as one of the Premier League's brightest young talents.</desc>
+    <desc>Alex Scott is the star that might never have been. Flying each weekend from his home island of Guernsey to Southampton's academy, Scott's love for the game was truly tested. His persistence in achieving his dream paid off though, and led to the start of a</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062310223/BannerTv?w=960%26h=540" />
   </programme>
   <programme channel="221" start="20261202110000 +0000" stop="20261202113000 +0000">
@@ -13409,22 +13415,22 @@
     <desc>A look at some of the best matches in the history of rugby's Six Nations.</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062154944/BannerTv?w=341%26h=192" />
   </programme>
-  <programme channel="247" start="20261201215000 +0000" stop="20261201234000 +0000">
+  <programme channel="247" start="20261201215000 +0000" stop="20261201233000 +0000">
     <title>Women's RLWC 2026 Australia v New Zealand</title>
     <desc>Australia and New Zealand meet in Brisbane in the 2026 Women's RLWC Grand Final.</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062154846/BannerTv?w=960%26h=540" />
   </programme>
-  <programme channel="247" start="20261201234000 +0000" stop="20261202001000 +0000">
+  <programme channel="247" start="20261201233000 +0000" stop="20261202000000 +0000">
     <title>Top 14 Highlights Round 10</title>
     <desc>Highlights of the latest round from the Top 14.</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062154946/BannerTv?w=960%26h=540" />
   </programme>
-  <programme channel="247" start="20261202001000 +0000" stop="20261202020000 +0000">
+  <programme channel="247" start="20261202000000 +0000" stop="20261202015000 +0000">
     <title>Nations Championship Scotland v Argentina</title>
     <desc>Scotland and the Pumas meet at Allianz Stadium, Twickenham in the 4th place final of this year's Nations Championship.</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062332184/BannerTv?w=341%26h=192" />
   </programme>
-  <programme channel="247" start="20261202020000 +0000" stop="20261202035000 +0000">
+  <programme channel="247" start="20261202015000 +0000" stop="20261202035000 +0000">
     <title>Nations Championship South Africa v France</title>
     <desc>South Africa and France lock horns at Allianz Stadium, Twickenham in the 2026 Nations Championship Final.</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062332185/BannerTv?w=341%26h=192" />
@@ -13449,27 +13455,27 @@
     <desc>A look at some of the best matches in the history of rugby's Six Nations.</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062154952/BannerTv?w=960%26h=540" />
   </programme>
-  <programme channel="247" start="20261202083000 +0000" stop="20261202102000 +0000">
+  <programme channel="247" start="20261202083000 +0000" stop="20261202101500 +0000">
     <title>Nations Championship Fiji v Italy</title>
     <desc>Fiji and Italy lock horns at Allianz Stadium, Twickenham in the 6th place final of this year's Nations Championship.</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062332190/BannerTv?w=341%26h=192" />
   </programme>
-  <programme channel="247" start="20261202102000 +0000" stop="20261202121000 +0000">
+  <programme channel="247" start="20261202101500 +0000" stop="20261202120000 +0000">
     <title>Nations Championship Ireland v Australia</title>
     <desc>Ireland and the Wallabies clash at Allianz Stadium, Twickenham in the 3rd place final of this year's Nations Championship.</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062332191/BannerTv?w=960%26h=540" />
   </programme>
-  <programme channel="247" start="20261202121000 +0000" stop="20261202124000 +0000">
+  <programme channel="247" start="20261202120000 +0000" stop="20261202123000 +0000">
     <title>Top 14 Highlights Round 10</title>
     <desc>Highlights of the latest round from the Top 14.</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062154955/BannerTv?w=960%26h=540" />
   </programme>
-  <programme channel="247" start="20261202124000 +0000" stop="20261202143000 +0000">
+  <programme channel="247" start="20261202123000 +0000" stop="20261202142000 +0000">
     <title>Nations Championship Scotland v Argentina</title>
     <desc>Scotland and the Pumas meet at Allianz Stadium, Twickenham in the 4th place final of this year's Nations Championship.</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062332193/BannerTv?w=341%26h=192" />
   </programme>
-  <programme channel="247" start="20261202143000 +0000" stop="20261202162000 +0000">
+  <programme channel="247" start="20261202142000 +0000" stop="20261202162000 +0000">
     <title>Nations Championship South Africa v France</title>
     <desc>South Africa and France lock horns at Allianz Stadium, Twickenham in the 2026 Nations Championship Final.</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062332194/BannerTv?w=960%26h=540" />
@@ -21055,16 +21061,16 @@
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062196861/BannerTv?w=960%26h=540" />
   </programme>
   <programme channel="435" start="20261202130000 +0000" stop="20261202133000 +0000">
-    <title>Axian's Street Journey</title>
+    <title>Axian's Restaurant Trails</title>
     <episode-num system="xmltv_ns">.0.0</episode-num>
-    <desc>Stroll through Malaysia historic streets with Axian, taste local cuisines, meet artisans, and discover the stories and flavors of each community.</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062196780/BannerTv?w=341%26h=192" />
+    <desc>Exploring the cultural significance and exquisite culinary skills of Cantonese restaurants originating from Guangzhou.</desc>
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062427374/BannerTv?w=960%26h=540" />
   </programme>
   <programme channel="435" start="20261202133000 +0000" stop="20261202140000 +0000">
-    <title>Axian's Street Journey</title>
+    <title>Axian's Restaurant Trails</title>
     <episode-num system="xmltv_ns">.1.0</episode-num>
-    <desc>Stroll through Malaysia historic streets with Axian, taste local cuisines, meet artisans, and discover the stories and flavors of each community.</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062196781/BannerTv?w=960%26h=540" />
+    <desc>Exploring the cultural significance and exquisite culinary skills of Cantonese restaurants originating from Guangzhou.</desc>
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062427375/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="435" start="20261202140000 +0000" stop="20261202143000 +0000">
     <title>Jeremy Pang's Asian Kitchen</title>
