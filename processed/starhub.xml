@@ -5142,7 +5142,13 @@
     <desc>Seeking a fresh start away from toxicity, 35-year-old Preeti falls deeply for Aarav, but the couple must constantly fight harsh social judgment over their age gap.</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062411841/BannerTv?w=960%26h=540" />
   </programme>
-  <programme channel="128" start="20261224080000 +0000" stop="20261224100000 +0000">
+  <programme channel="128" start="20261224080000 +0000" stop="20261224083000 +0000">
+    <title>Mahadev %26 Sons</title>
+    <episode-num system="xmltv_ns">.275.0</episode-num>
+    <desc>Mahadev is a man of principles, leading a strict household as the family head! But bound to fly high, his children rebel, and a generational clash ensues!</desc>
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062411890/BannerTv?w=341%26h=192" />
+  </programme>
+  <programme channel="128" start="20261224083000 +0000" stop="20261224100000 +0000">
     <title>Pyaar Ka Pressure Cooker</title>
     <episode-num system="xmltv_ns">.2.0</episode-num>
     <desc>Ten unsure couples move into a tense house for seven weeks, facing hard tests and parents' advice to figure out whether they should stay together or walk away.</desc>
@@ -5152,7 +5158,7 @@
     <title>Mahadev %26 Sons</title>
     <episode-num system="xmltv_ns">.275.0</episode-num>
     <desc>Mahadev is a man of principles, leading a strict household as the family head! But bound to fly high, his children rebel, and a generational clash ensues!</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062411890/BannerTv?w=341%26h=192" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062411894/BannerTv?w=960%26h=540" />
   </programme>
   <programme channel="128" start="20261224103000 +0000" stop="20261224110000 +0000">
     <title>Shayad Yahi Hai Pyaar</title>
@@ -5190,11 +5196,17 @@
     <desc>Ambitious Sangam marries the carefree Krishna Bacchan and enters a household of men unaccustomed to living with a woman. Can the new bahu win over the eccentric Bacchan family?</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062411845/BannerTv?w=960%26h=540" />
   </programme>
-  <programme channel="128" start="20261224133000 +0000" stop="20261224153000 +0000">
+  <programme channel="128" start="20261224133000 +0000" stop="20261224150000 +0000">
     <title>Pyaar Ka Pressure Cooker</title>
     <episode-num system="xmltv_ns">.2.0</episode-num>
     <desc>Ten unsure couples move into a tense house for seven weeks, facing hard tests and parents' advice to figure out whether they should stay together or walk away.</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062510225/BannerTv?w=960%26h=540" />
+  </programme>
+  <programme channel="128" start="20261224150000 +0000" stop="20261224153000 +0000">
+    <title>Queen</title>
+    <episode-num system="xmltv_ns">.28.0</episode-num>
+    <desc>Neeti's life takes a dramatic turn after heartbreak and a traumatic incident. Entering a powerful political family, she faces hidden challenges, complex relationships, and a fight to rebuild her life.</desc>
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062265296/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="128" start="20261224153000 +0000" stop="20261224160000 +0000">
     <title>Shayad Yahi Hai Pyaar</title>
@@ -5212,7 +5224,7 @@
     <title>Mahadev %26 Sons</title>
     <episode-num system="xmltv_ns">.275.0</episode-num>
     <desc>Mahadev is a man of principles, leading a strict household as the family head! But bound to fly high, his children rebel, and a generational clash ensues!</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062411894/BannerTv?w=960%26h=540" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062411907/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="128" start="20261224170000 +0000" stop="20261224173000 +0000">
     <title>Bareilly Ki Bacchan</title>
@@ -5230,7 +5242,7 @@
     <title>Queen</title>
     <episode-num system="xmltv_ns">.28.0</episode-num>
     <desc>Neeti's life takes a dramatic turn after heartbreak and a traumatic incident. Entering a powerful political family, she faces hidden challenges, complex relationships, and a fight to rebuild her life.</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062265296/BannerTv?w=341%26h=192" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062265299/BannerTv?w=960%26h=540" />
   </programme>
   <programme channel="128" start="20261224183000 +0000" stop="20261224190000 +0000">
     <title>Shayad Yahi Hai Pyaar</title>
@@ -5254,7 +5266,7 @@
     <title>Queen</title>
     <episode-num system="xmltv_ns">.28.0</episode-num>
     <desc>Neeti's life takes a dramatic turn after heartbreak and a traumatic incident. Entering a powerful political family, she faces hidden challenges, complex relationships, and a fight to rebuild her life.</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062265299/BannerTv?w=960%26h=540" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062265301/BannerTv?w=960%26h=540" />
   </programme>
   <programme channel="128" start="20261224203000 +0000" stop="20261224210000 +0000">
     <title>Tuu Juliet Jatt Di</title>
@@ -5266,7 +5278,7 @@
     <title>Mahadev %26 Sons</title>
     <episode-num system="xmltv_ns">.275.0</episode-num>
     <desc>Mahadev is a man of principles, leading a strict household as the family head! But bound to fly high, his children rebel, and a generational clash ensues!</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062411907/BannerTv?w=341%26h=192" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062411913/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="128" start="20261224213000 +0000" stop="20261224220000 +0000">
     <title>Dr. Aarambhi</title>
@@ -5284,7 +5296,7 @@
     <title>Queen</title>
     <episode-num system="xmltv_ns">.28.0</episode-num>
     <desc>Neeti's life takes a dramatic turn after heartbreak and a traumatic incident. Entering a powerful political family, she faces hidden challenges, complex relationships, and a fight to rebuild her life.</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062265301/BannerTv?w=960%26h=540" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062265307/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="128" start="20261224230000 +0000" stop="20261224233000 +0000">
     <title>Mannat 2: Har Khushi Paane Ki</title>
@@ -5320,13 +5332,19 @@
     <title>Mahadev %26 Sons</title>
     <episode-num system="xmltv_ns">.275.0</episode-num>
     <desc>Mahadev is a man of principles, leading a strict household as the family head! But bound to fly high, his children rebel, and a generational clash ensues!</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062411913/BannerTv?w=341%26h=192" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062411916/BannerTv?w=341%26h=192" />
   </programme>
-  <programme channel="128" start="20261225020000 +0000" stop="20261225040000 +0000">
+  <programme channel="128" start="20261225020000 +0000" stop="20261225033000 +0000">
     <title>Pyaar Ka Pressure Cooker</title>
     <episode-num system="xmltv_ns">.2.0</episode-num>
     <desc>Ten unsure couples move into a tense house for seven weeks, facing hard tests and parents' advice to figure out whether they should stay together or walk away.</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062510248/BannerTv?w=960%26h=540" />
+  </programme>
+  <programme channel="128" start="20261225033000 +0000" stop="20261225040000 +0000">
+    <title>Queen</title>
+    <episode-num system="xmltv_ns">.28.0</episode-num>
+    <desc>Neeti's life takes a dramatic turn after heartbreak and a traumatic incident. Entering a powerful political family, she faces hidden challenges, complex relationships, and a fight to rebuild her life.</desc>
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062697549/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="128" start="20261225040000 +0000" stop="20261225043000 +0000">
     <title>Mannat 2: Har Khushi Paane Ki</title>
@@ -8250,37 +8268,37 @@
     <desc>A middle-aged man seeks a non-tech connection with his sons, hoping to strengthen their bond in an increasingly digital world and create meaningful, offline memories together.</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_349/Logo?w=341%26h=192" />
   </programme>
-  <programme channel="140" start="20261224073000 +0000" stop="20261224103000 +0000">
+  <programme channel="140" start="20261224073000 +0000" stop="20261224104000 +0000">
     <title>Hridayam</title>
     <desc>Arun's journey: troubled student to responsible adult, showcasing growth. Release Year: 2022 Director: Vineeth Sreenivasan</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_349/Logo?w=341%26h=192" />
   </programme>
-  <programme channel="140" start="20261224103000 +0000" stop="20261224133000 +0000">
+  <programme channel="140" start="20261224104000 +0000" stop="20261224133000 +0000">
     <title>Itti Mani made in China</title>
     <desc>Ittymaani, raised in China, sells fake products in India. When he tries to help lonely Annamma, her illness lands him in unexpected emotional and legal trouble.</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_349/Logo?w=341%26h=192" />
   </programme>
-  <programme channel="140" start="20261224133000 +0000" stop="20261224163000 +0000">
+  <programme channel="140" start="20261224133000 +0000" stop="20261224164000 +0000">
     <title>Rdx</title>
     <desc>Young friends split and reunite after brutal assault.</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_349/Logo?w=341%26h=192" />
   </programme>
-  <programme channel="140" start="20261224163000 +0000" stop="20261224193000 +0000">
+  <programme channel="140" start="20261224164000 +0000" stop="20261224191000 +0000">
     <title>Thanneer Mathan dinangal</title>
     <desc>Jaison's crush on Keerthy entangles with teacher Ravi, sparking turmoil. Release Year: 2019 Director: Girish A.D.</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_349/Logo?w=341%26h=192" />
   </programme>
-  <programme channel="140" start="20261224193000 +0000" stop="20261224213000 +0000">
+  <programme channel="140" start="20261224191000 +0000" stop="20261224213000 +0000">
     <title>Vismayam</title>
     <desc>Four individuals navigate everyday challenges, striving to overcome them. Release Year: 1998 Director: Raghunath Paleri</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_349/Logo?w=341%26h=192" />
   </programme>
-  <programme channel="140" start="20261224213000 +0000" stop="20261224233000 +0000">
+  <programme channel="140" start="20261224213000 +0000" stop="20261224232000 +0000">
     <title>By The People</title>
     <desc>Driven by vengeance, crippled ex-cop Rajan recruits a team of vigilantes while working as a jailer to bring down the powerful criminal who destroyed his life. Release Year: 2005 Director: Jayaraj</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_349/Logo?w=341%26h=192" />
   </programme>
-  <programme channel="140" start="20261224233000 +0000" stop="20261225013000 +0000">
+  <programme channel="140" start="20261224232000 +0000" stop="20261225013000 +0000">
     <title>Achayans</title>
     <desc>A road trip with two girls turns sinister after one is found dead! Release Year: 2017 Director: Kannan Thamarakkulam</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_349/Logo?w=341%26h=192" />
@@ -12893,7 +12911,7 @@
   </programme>
   <programme channel="221" start="20261224163000 +0000" stop="20261224170000 +0000">
     <title>PREVIEW - THU 24 DEC</title>
-    <desc>A tightly packed look-ahead to the forthcoming match round with a mix of player interviews and special features.</desc>
+    <desc>The festive fixtures are upon us, and we'll be previewing Arsenal's trip to Crystal Palace, Coventry boss Frank Lampard taking on his former club Chelsea, and Hull's clash with Liverpool.</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062507215/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="221" start="20261224170000 +0000" stop="20261224180000 +0000">
@@ -12910,7 +12928,7 @@
   <programme channel="221" start="20261224190000 +0000" stop="20261224193000 +0000">
     <title>THE BIG INTERVIEW</title>
     <episode-num system="xmltv_ns">.18.0</episode-num>
-    <desc>Extended sit-downs and more informal 'out and about' interview with the Premier League's biggest stars, providing players with a platform to tell their story in their own words.</desc>
+    <desc>The Big Interview sits down with Jurrien and Quinten Timber, the Dutch twins making a name for themselves in the Premier League. The brothers discuss growing up in Utrecht, their journey together at Feyenoord and then Ajax, before eventually splitting and furthering their careers at different clubs. The Dutch internationals talk about their family?s football culture and how they?ve remained close and supported each other throughout their lives.</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062507218/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="221" start="20261224193000 +0000" stop="20261224200000 +0000">
@@ -12938,7 +12956,7 @@
   </programme>
   <programme channel="221" start="20261224223000 +0000" stop="20261224230000 +0000">
     <title>PREVIEW - THU 24 DEC</title>
-    <desc>A tightly packed look-ahead to the forthcoming match round with a mix of player interviews and special features.</desc>
+    <desc>The festive fixtures are upon us, and we'll be previewing Arsenal's trip to Crystal Palace, Coventry boss Frank Lampard taking on his former club Chelsea, and Hull's clash with Liverpool.</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062507223/BannerTv?w=960%26h=540" />
   </programme>
   <programme channel="221" start="20261224230000 +0000" stop="20261224233000 +0000">
@@ -25870,7 +25888,7 @@
   </programme>
   <programme channel="701" start="20261224013000 +0000" stop="20261224020000 +0000">
     <title>AI Decoded</title>
-    <desc>AI Decoded looks at the year's developments in artificial intelligence, and explores what might lie ahead.</desc>
+    <desc>2026 was the year AI changed everything. AI Decoded looks at the year's developments in artificial intelligence, and explores what might lie ahead.</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062429898/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="701" start="20261224020000 +0000" stop="20261224023000 +0000">
@@ -25890,7 +25908,7 @@
   </programme>
   <programme channel="701" start="20261224033000 +0000" stop="20261224040000 +0000">
     <title>Elbridge Colby: The Interview</title>
-    <desc>Sumi Somaskanda speaks with Elbridge Colby, US Under Secretary of Defense for Policy, about how the Trump administration is redefining America’s global security commitments.</desc>
+    <desc>Sumi Somaskanda speaks with Elbridge Colby, US Under Secretary of Defense for Policy, about how the Trump administration is redefining America's global security commitments.</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062644667/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="701" start="20261224040000 +0000" stop="20261224043000 +0000">
@@ -25950,7 +25968,7 @@
   </programme>
   <programme channel="701" start="20261224093000 +0000" stop="20261224100000 +0000">
     <title>AI Decoded</title>
-    <desc>AI Decoded looks at the year's developments in artificial intelligence, and explores what might lie ahead.</desc>
+    <desc>2026 was the year AI changed everything. AI Decoded looks at the year's developments in artificial intelligence, and explores what might lie ahead.</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062429942/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="701" start="20261224100000 +0000" stop="20261224103000 +0000">
@@ -26090,7 +26108,7 @@
   </programme>
   <programme channel="701" start="20261224233000 +0000" stop="20261225000000 +0000">
     <title>AI Decoded</title>
-    <desc>AI Decoded looks at the year's developments in artificial intelligence, and explores what might lie ahead.</desc>
+    <desc>2026 was the year AI changed everything. AI Decoded looks at the year's developments in artificial intelligence, and explores what might lie ahead.</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062429948/BannerTv?w=960%26h=540" />
   </programme>
   <programme channel="701" start="20261225000000 +0000" stop="20261225003000 +0000">
@@ -28867,7 +28885,7 @@
   </programme>
   <programme channel="711" start="20261224020000 +0000" stop="20261224030000 +0000">
     <title>CNN NewsNight</title>
-    <desc>Stay tuned to CNN for the most up-to-date news, interviews, business reports, sports results and weather.</desc>
+    <desc>Abby Phillip leads a roundtable discussion on the day's biggest stories and issues shaping our world.</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062590353/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="711" start="20261224030000 +0000" stop="20261224040000 +0000">
@@ -28877,7 +28895,7 @@
   </programme>
   <programme channel="711" start="20261224040000 +0000" stop="20261224050000 +0000">
     <title>The Story Is With Elex Michaelson</title>
-    <desc>Stay tuned to CNN for the most up-to-date news, interviews, business reports, sports results and weather.</desc>
+    <desc>Elex Michaelson tackles the breaking stories making headlines with sharp analysis, fresh perspective, and a dose of humor.</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062495105/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="711" start="20261224050000 +0000" stop="20261224060000 +0000">
@@ -28892,7 +28910,7 @@
   </programme>
   <programme channel="711" start="20261224070000 +0000" stop="20261224073000 +0000">
     <title>CNN Newsroom</title>
-    <desc>Stay tuned to CNN for the most up-to-date news, interviews, business reports, sports results and weather.</desc>
+    <desc>Live context and clarity to the day's top stories from around the world.</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062335673/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="711" start="20261224073000 +0000" stop="20261224080000 +0000">
@@ -28902,7 +28920,7 @@
   </programme>
   <programme channel="711" start="20261224080000 +0000" stop="20261224083000 +0000">
     <title>CNN Newsroom</title>
-    <desc>Stay tuned to CNN for the most up-to-date news, interviews, business reports, sports results and weather.</desc>
+    <desc>Live context and clarity to the day's top stories from around the world.</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062335674/BannerTv?w=960%26h=540" />
   </programme>
   <programme channel="711" start="20261224083000 +0000" stop="20261224090000 +0000">
@@ -28912,7 +28930,7 @@
   </programme>
   <programme channel="711" start="20261224090000 +0000" stop="20261224093000 +0000">
     <title>CNN Newsroom</title>
-    <desc>Stay tuned to CNN for the most up-to-date news, interviews, business reports, sports results and weather.</desc>
+    <desc>Live context and clarity to the day's top stories from around the world.</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062335676/BannerTv?w=960%26h=540" />
   </programme>
   <programme channel="711" start="20261224093000 +0000" stop="20261224100000 +0000">
@@ -28942,18 +28960,18 @@
   </programme>
   <programme channel="711" start="20261224133000 +0000" stop="20261224140000 +0000">
     <title>World Sport Special</title>
-    <desc>It’s been a monumental year in global football, with the North America World Cup taking center stage and Lionel Messi and Cristiano Ronaldo retiring.</desc>
+    <desc>It's been a monumental year in global football, with the North America World Cup taking center stage and Lionel Messi and Cristiano Ronaldo retiring.</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062495118/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="711" start="20261224140000 +0000" stop="20261224143000 +0000">
     <title>Connect the World</title>
-    <desc>Stay tuned to CNN for the most up-to-date news, interviews, business reports, sports results and weather.</desc>
+    <desc>Becky Anderson explores diverse perspectives and explains global issues of the day.</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062335682/BannerTv?w=960%26h=540" />
   </programme>
   <programme channel="711" start="20261224143000 +0000" stop="20261224150000 +0000">
     <title>Visionaries</title>
-    <desc>Stay tuned to CNN for the most up-to-date news, interviews, business reports, sports results and weather.</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062671995/BannerTv?w=960%26h=540" />
+    <desc>In Qatar, two women are making their mark on the world in very different ways.</desc>
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062702108/BannerTv?w=960%26h=540" />
   </programme>
   <programme channel="711" start="20261224150000 +0000" stop="20261224160000 +0000">
     <title>The Situation Room</title>
@@ -28967,7 +28985,7 @@
   </programme>
   <programme channel="711" start="20261224163000 +0000" stop="20261224170000 +0000">
     <title>CNN Creators</title>
-    <desc>Live from Doha, Qatar, CNN Creators follows a team of digital-native storytellers as they navigate the stories that matter most, with a focus on tech, art, culture, sport, and social trends.</desc>
+    <desc>The CNN Creators reflect on their most swiped on stories of 2026.</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062335686/BannerTv?w=960%26h=540" />
   </programme>
   <programme channel="711" start="20261224170000 +0000" stop="20261224180000 +0000">
@@ -28996,28 +29014,28 @@
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062672003/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="711" start="20261224213000 +0000" stop="20261224220000 +0000">
-    <title>Quest Means Business Special</title>
-    <desc>Stay tuned to CNN for the most up-to-date news, interviews, business reports, sports results and weather.</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062495129/BannerTv?w=960%26h=540" />
+    <title>The Best of Quest Means Business</title>
+    <desc>Richard takes you on a journey around the world as he looks back through the biggest business news stories of the year.</desc>
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062702117/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="711" start="20261224220000 +0000" stop="20261224223000 +0000">
     <title>Mission Tiger</title>
     <desc>Meet the people working to build and restore 'green arteries' and learn how saving one big cat ripples across entire ecosystems.</desc>
-    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062688572/BannerTv?w=341%26h=192" />
+    <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062702118/BannerTv?w=960%26h=540" />
   </programme>
   <programme channel="711" start="20261224223000 +0000" stop="20261224230000 +0000">
     <title>World Sport Special</title>
-    <desc>It’s been a monumental year in global football, with the North America World Cup taking center stage and Lionel Messi and Cristiano Ronaldo retiring.</desc>
+    <desc>It's been a monumental year in global football, with the North America World Cup taking center stage and Lionel Messi and Cristiano Ronaldo retiring.</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062495131/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="711" start="20261224230000 +0000" stop="20261224233000 +0000">
     <title>The Brief With Jim Sciutto Special: The Best of The Brief</title>
-    <desc>Stay tuned to CNN for the most up-to-date news, interviews, business reports, sports results and weather.</desc>
+    <desc>Jim Sciutto brings you his biggest stories of the year from around the world, leaning into his expertise for geopolitics, and international affairs.</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062521145/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="711" start="20261224233000 +0000" stop="20261225000000 +0000">
     <title>CNN Creators</title>
-    <desc>Live from Doha, Qatar, CNN Creators follows a team of digital-native storytellers as they navigate the stories that matter most, with a focus on tech, art, culture, sport, and social trends.</desc>
+    <desc>The CNN Creators reflect on their most swiped on stories of 2026.</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062335737/BannerTv?w=960%26h=540" />
   </programme>
   <programme channel="711" start="20261225000000 +0000" stop="20261225010000 +0000">
@@ -33741,7 +33759,7 @@
   <programme channel="815" start="20261224140000 +0000" stop="20261224140500 +0000">
     <title>National Heritage Pilgrimage De O</title>
     <episode-num system="xmltv_ns">.67.0</episode-num>
-    <desc>KBS World continues to bring entertaining and informative programmes to viewers!</desc>
+    <desc>Korea's national heritage, rich in history, culture, and natural beauty, comes alive in this documentary.</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062624799/BannerTv?w=960%26h=540" />
   </programme>
   <programme channel="815" start="20261224140500 +0000" stop="20261224153500 +0000">
@@ -33798,7 +33816,7 @@
   <programme channel="815" start="20261224205500 +0000" stop="20261224210000 +0000">
     <title>National Heritage Pilgrimage De O</title>
     <episode-num system="xmltv_ns">.67.0</episode-num>
-    <desc>KBS World continues to bring entertaining and informative programmes to viewers!</desc>
+    <desc>Korea's national heritage, rich in history, culture, and natural beauty, comes alive in this documentary.</desc>
     <icon src="https://imageservice.starhub.otvse.com/images/v1/image/tvshow/GLOBAL_TC0062624809/BannerTv?w=341%26h=192" />
   </programme>
   <programme channel="815" start="20261224210000 +0000" stop="20261224223000 +0000">
